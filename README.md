@@ -1,11 +1,11 @@
-🧭 QueryPilot: AI-Powered SQL Assistant
+#🧭 QueryPilot: AI-Powered SQL Assistant
 Ask questions about your data in plain English and get SQL you can trust.
 Live demo: https://querypilot-ai-sql.streamlit.app/
 
 ⚠️ You'll need your own free Gemini API key to use this. Get one at aistudio.google.com/apikey, then paste it into the `.env` file as `GEMINI_API_KEY=your-key-here`.
 
 
-Features
+##Features
 
 * Chat with your data: upload CSV files and get real answers, not just SQL
 * Connect a live database: PostgreSQL, MySQL, MariaDB, SQL Server or a SQLite file — QueryPilot reads your tables automatically and runs validated, read-only queries directly on it
@@ -17,16 +17,16 @@ Features
 * Usable from Claude too: an MCP server exposes the same safe query tools to AI assistants like Claude Desktop
 * Light and dark mode
 
-Tech stack
+##Tech stack
 Python · Streamlit · Google Gemini (`google-genai`) · pandas · SQLAlchemy · SQLite · SQLGlot · pytest
 
-How it works
+##How it works
 
 ```
 Question → Orchestrator → Gemini writes SQL → SQLGlot validates → (auto-repair) → runs on your CSV sandbox or your connected database → results
 ```
 
-Project structure
+##Project structure
 
 ```
 ai_engine/   Gemini client, SQL generator and refiner, orchestrator
