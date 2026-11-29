@@ -14,7 +14,6 @@ Live demo: https://querypilot-ai-sql.streamlit.app/
 * Conversational: refine queries ("only 2025", "sort by city"), paste errors to get fixes, or ask "explain this query"
 * Self-correcting: if a generated query fails validation or execution, Gemini gets one automatic attempt to fix it
 * Saved chats with memory: every chat keeps its schema, data (or database connection) and conversation — passwords are never saved
-* Usable from Claude too: an MCP server exposes the same safe query tools to AI assistants like Claude Desktop
 * Light and dark mode
 
 ## Tech stack
@@ -35,6 +34,5 @@ validation/  SQLGlot safety checks
 data/        CSV processing, sandboxed execution, live database connections
 utils/       conversation memory, chat storage
 ui/          components and styles
-mcp_server.py  exposes the backend as MCP tools
 tests/       70 tests
 ```
